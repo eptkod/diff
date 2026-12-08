@@ -25,6 +25,10 @@ Give the user both full paths in your final message. If a build fails, say so pl
 
 Follow [RELEASES.md](RELEASES.md). Releases ship `builds/diff.dmg`, made from the `.app`, and `builds/diff-setup.exe`.
 
+## Missing local folders
+
+If `node_modules/`, `src-tauri/target/`, `builds/` or other generated folders are missing, the owner deleted them to save space. See [RESTORE.md](RESTORE.md) to get them back.
+
 ## Commands
 
 - `npm run builds`: build the `.app` and `.exe` into `builds/`
